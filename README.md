@@ -1,18 +1,36 @@
 # Muhammad Abdullah
 
-**AI Engineer · Document AI · LLM systems**
+**AI Engineer | LLM Systems | Document AI | Applied Machine Learning**
 
-I build LLM pipelines, retrieval systems, and applied ML APIs. At Bitwords, I work on **Protake**, where architectural PDFs become measurable drywall takeoffs. Batching model calls at the project level cut LLM analysis from **478 s to 220 s (54%)**. AI processing for the upload-to-ready workflow cost approximately **$0.03 per project**.
+I design and ship production LLM and document-intelligence systems end to end, from ingestion pipelines and model orchestration to APIs, interactive tooling, and test coverage.
 
-## Projects to explore
+**Currently:** AI Engineer at Bitwords, where I built the core AI engine of Protake, a construction-tech SaaS that turns architectural PDF plans into automated material takeoffs.
 
-| Project | What I built |
-| --- | --- |
-| [Scholar Hunt](https://github.com/abdullah-ai-018/Scholar-Hunt) | A scholarship research workspace with LangChain retrieval, résumé scoring, application tracking, and CV generation. |
-| [Fraud & Phishing Detection API](https://github.com/abdullah-ai-018/Phishing-Fraud-Detection-API) | Multilingual defensive classification across text, images, and audio, with PII redaction and explainable results. |
-| [InternBuddy](https://github.com/abdullah-ai-018/internbuddy) | An internship lifecycle platform for onboarding, assessments, grading, and certification. See the [LMS](https://github.com/abdullah-ai-018/internbuddy-lms) and [proctoring service](https://github.com/abdullah-ai-018/internbuddy-proctor). |
-| [Drywall detection experiments](https://github.com/abdullah-ai-018/test-model) | Python experiments and notebooks for detecting drywall features in plan drawings. |
+- Cut LLM analysis latency by 54% (478 s to 220 s) through project-level batched inference
+- Brought the full upload-to-ready flow to about $0.03 per project
+- Built a fault-tolerant PDF ingestion engine and a CAD-style takeoff engine with Excel and PDF export
 
-**Tools I work with** · Python, FastAPI, LangChain, Gemini, TensorFlow, OpenCV, PostgreSQL, and Docker.
+## Featured Projects
 
-**Get in touch** · [Email](mailto:abdullah2507abdullah2507@gmail.com) · [LinkedIn](https://www.linkedin.com/in/muhammadabdullah-ai-engineer)
+| Project | What it does |
+|---|---|
+| [Scholar Hunt](https://github.com/abdullah-ai-018/Scholar-Hunt) | LangChain RAG workspace for scholarship discovery, ATS résumé scoring, application tracking, and CV generation |
+| [Fraud & Phishing Detection API](https://github.com/abdullah-ai-018/Phishing-Fraud-Detection-API) | Multilingual fraud detection across text, images (OCR), and audio (speech-to-text), with PII redaction and explainable outputs |
+| [InternBuddy](https://github.com/abdullah-ai-018/internbuddy) | AI internship lifecycle platform with computer-vision proctoring, assessments, grading, and certification |
+| [Drywall Detection](https://github.com/abdullah-ai-018/test-model) | Python experiments and notebooks for detecting drywall features in architectural plans |
+
+## Tech Stack
+
+**AI/ML:** LLMs, RAG, LangChain, Gemini API, Hugging Face, TensorFlow, Scikit-learn, YOLOv8, OpenCV, OCR  
+**Backend:** Python, FastAPI, Django, Flask, REST APIs, Celery, Redis  
+**Data & Infra:** PostgreSQL, MongoDB, Docker, AWS, CI/CD, Linux
+
+## Education
+
+B.S. in Artificial Intelligence, Khwaja Fareed University of Engineering & Information Technology (KFUEIT), 2022 – 2026
+
+## Get in Touch
+
+- LinkedIn: [linkedin.com/in/muhammadabdullah-ai-engineer](https://www.linkedin.com/in/muhammadabdullah-ai-engineer)
+- Email: [abdullah2507abdullah2507@gmail.com](mailto:abdullah2507abdullah2507@gmail.com)
+- Location: Lahore, Pakistan
